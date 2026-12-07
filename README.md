@@ -15,4 +15,4 @@
         <img align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wojciech-kowalik&layout=compact" alt="wojciech-kowalik" /></td>
     </tr>
 </table>
-<b style="font-size: smaller;">Last update:</b> <span style="font-size: smaller;">30.11.2026, 09:07:09</span>
+<b style="font-size: smaller;">Last update:</b> <span style="font-size: smaller;">7.12.2026, 08:58:21</span>
